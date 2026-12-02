@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ателье · Тарабукина 40</title>
+  <meta name="description" content="Ателье на Тарабукина, 40, Симферополь. Пошив и ремонт одежды." />
+  <meta name="theme-color" content="#f7f3ec" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+  <header class="top">
+    <a class="brand" href="#top">Ателье<span>40</span></a>
+    <nav class="links">
+      <a href="#work">Услуги</a>
+      <a href="#place">Место</a>
+      <a href="#book">Запись</a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="theme-btn" id="theme-btn" aria-label="Сменить тему">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+      <a class="pill-call" href="tel:+79787424577">Позвонить</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Симферополь · Центральный</p>
+        <h1>Швейное ателье<br /><em>на Тарабукина</em></h1>
+        <p class="deck">
+          Пошив и ремонт одежды, подгонка, работа с текстилем, мехом и кожей.
+          Данные с открытых карт — рейтинг 4.8.
+        </p>
+        <div class="hero-row">
+          <div class="live" id="status">
+            <i id="dot"></i>
+            <span id="status-text">…</span>
+          </div>
+          <a class="btn solid" href="tel:+79787424577">+7 (978) 742-45-77</a>
+          <a class="btn line" href="#book">Записаться</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-stats">
+          <div class="stat stat-rating">
+            <strong>4.8</strong>
+            <div class="stars" aria-label="Оценка 4.8 из 5">
+              <span class="star" style="--i:0">★</span>
+              <span class="star" style="--i:1">★</span>
+              <span class="star" style="--i:2">★</span>
+              <span class="star" style="--i:3">★</span>
+              <span class="star partial" style="--i:4">★</span>
+            </div>
+            <span>на картах</span>
+          </div>
+          <div class="stat">
+            <strong>Пн–Сб</strong>
+            <span>10:00–19:00</span>
+          </div>
+          <div class="stat">
+            <strong>Вс</strong>
+            <span>10:00–17:00</span>
+          </div>
+        </div>
+        <p class="panel-addr">ул. Тарабукина, 40<br />остановка «Цветочная» · ~1 мин</p>
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Материалы">
+      <div class="strip-head">
+        <h2>Материалы</h2>
+        <p>С чем работаем</p>
+      </div>
+      <div class="strip-track">
+        <figure class="mat">
+          <img src="materials/textile.jpg" alt="" loading="lazy" />
+          <figcaption>Текстиль</figcaption>
+        </figure>
+        <figure class="mat">
+          <img src="materials/silk.jpg" alt="" loading="lazy" />
+          <figcaption>Шёлк</figcaption>
+        </figure>
+        <figure class="mat">
+          <img src="materials/leather.jpg" alt="" loading="lazy" />
+          <figcaption>Кожа</figcaption>
+        </figure>
+        <figure class="mat">
+          <img src="materials/fur.jpg" alt="" loading="lazy" />
+          <figcaption>Мех</figcaption>
+        </figure>
+        <figure class="mat">
+          <img src="materials/denim.jpg" alt="" loading="lazy" />
+          <figcaption>Деним</figcaption>
+        </figure>
+        <figure class="mat">
+          <img src="materials/knit.jpg" alt="" loading="lazy" />
+          <figcaption>Трикотаж</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="work" class="work">
+      <div class="work-head">
+        <p class="eyebrow">Услуги</p>
+        <h2>Что берём в работу</h2>
+        <p class="note">Цены на картах не указаны — ориентир «по запросу».</p>
+      </div>
+      <ol class="work-list">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <h3>Пошив</h3>
+            <p>Платья, костюмы, брюки, верхняя и спецодежда</p>
+          </div>
+          <span class="tag">по запросу</span>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <h3>Ремонт</h3>
+            <p>Молнии, подгиб, штопка, укрепление швов</p>
+          </div>
+          <span class="tag">по запросу</span>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <h3>Подгонка</h3>
+            <p>Укоротить, сузить, расширить по фигуре</p>
+          </div>
+          <span class="tag">по запросу</span>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <h3>Мех и кожа</h3>
+            <p>Пошив и ремонт изделий из меха, кожи и текстиля</p>
+          </div>
+          <span class="tag">по запросу</span>
+        </li>
+        <li>
+          <span class="num">05</span>
+          <div>
+            <h3>Вышивка</h3>
+            <p>Декор и надписи по ткани</p>
+          </div>
+          <span class="tag">по запросу</span>
+        </li>
+        <li>
+          <span class="num">06</span>
+          <div>
+            <h3>Срочный заказ</h3>
+            <p>Срок уточняйте по телефону</p>
+          </div>
+          <span class="tag">по запросу</span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="place" class="place">
+      <div class="hours-box">
+        <p class="eyebrow">Режим</p>
+        <h2>Часы</h2>
+        <ul id="hours-list"></ul>
+        <p class="tiny">В праздники график лучше уточнить по телефону.</p>
+      </div>
+      <div class="map-box">
+        <iframe
+          title="Яндекс Карта — Тарабукина 40"
+          src="https://yandex.ru/map-widget/v1/?um=constructor%3A0f3fb089a877cc6fbad65f7937e7d63c5e6f65db1935cd9e15772bd1bf2b4edd&amp;source=constructor"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="map-links">
+          <a href="https://yandex.ru/maps/146/simferopol/?ll=34.120449%2C44.934326&mode=routes&rtext=~44.934623%2C34.121103&rtt=auto&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D136197552464&z=16.98" target="_blank" rel="noreferrer">Маршрут Яндекс</a>
+          <a href="https://2gis.ru/simferopol/search/%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%B5%20%D0%A2%D0%B0%D1%80%D0%B0%D0%B1%D1%83%D0%BA%D0%B8%D0%BD%D0%B0%2040" target="_blank" rel="noreferrer">2ГИС</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="book">
+      <div class="book-intro">
+        <p class="eyebrow">Запись</p>
+        <h2>Оставить заявку</h2>
+        <p class="note">Заявка откроет WhatsApp с готовым текстом. Можно позже переключить на бота MAX.</p>
+      </div>
+      <form id="book-form" class="form" novalidate>
+        <label>
+          <span>Имя</span>
+          <input name="name" type="text" required autocomplete="name" placeholder="Как к вам обращаться" />
+        </label>
+        <label>
+          <span>Телефон</span>
+          <input name="phone" type="tel" required autocomplete="tel" placeholder="+7 …" />
+        </label>
+        <label>
+          <span>Услуга</span>
+          <select name="service" required>
+            <option value="">Выберите</option>
+            <option>Пошив</option>
+            <option>Ремонт</option>
+            <option>Подгонка</option>
+            <option>Мех и кожа</option>
+            <option>Вышивка</option>
+            <option>Срочный заказ</option>
+            <option>Другое</option>
+          </select>
+        </label>
+        <label>
+          <span>Дата / время</span>
+          <input name="when" type="text" placeholder="Завтра после 15:00" />
+        </label>
+        <label class="wide">
+          <span>Комментарий</span>
+          <textarea name="comment" rows="3" placeholder="Что нужно сделать"></textarea>
+        </label>
+        <button class="btn solid wide-btn" type="submit">Отправить в WhatsApp</button>
+        <p class="form-msg" id="form-hint">Номер ателье: +7 978 742-45-77</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Демо-визитка по данным карт: «Ателье», ул. Тарабукина, 40, +7 (978) 742-45-77, пн–сб 10:00–19:00, вс 10:00–17:00, рейтинг 4.8.</p>
+  </footer>
+
+  <a class="fab" href="tel:+79787424577" aria-label="Позвонить">☎</a>
+  <script src="app.js"></script>
+</body>
+</html>
