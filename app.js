@@ -8,7 +8,7 @@ const HOURS = [
   [0, "Воскресенье", "10:00", "17:00"],
 ];
 
-const WHATSAPP_NUMBER = "79787424577";
+const MAX_PHONE = "79782422244"; // номер для подсказки
 const THEME_KEY = "atelier-theme";
 
 function nowSimf() {
@@ -125,8 +125,17 @@ form?.addEventListener("submit", (e) => {
   if (when) lines.push("Когда: " + when);
   if (comment) lines.push("Комментарий: " + comment);
 
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+  const text = lines.join("\n");
+
+  // Копируем текст заявки в буфер обмена
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).catch(() => {});
+  }
+
+  // Личная ссылка-приглашение ателье
+  const url = "https://max.ru/u/f9LHodD0cOI6sHj0mRt9gHtAT3I0bsSV3s_EWkOCKM1nYCPsQRTHOW8dD0A";
+
   hint.className = "form-msg ok";
-  hint.textContent = "Открываем WhatsApp…";
+  hint.textContent = "Текст заявки скопирован. Открываем MAX…";
   window.open(url, "_blank", "noopener,noreferrer");
 });
